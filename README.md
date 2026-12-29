@@ -15,6 +15,8 @@ except as permitted by applicable law or written agreement.
 
 # Locke Real Estate Management
 
+[Release guide and comparison](RELEASE.md) · [Share feedback](https://github.com/Locke-Development/Locke_Real_Estate_Management/discussions)
+
 **Transaction management · In development**
 
 Locke RE is designed to help residential real estate teams trace deadlines and obligations to the language in a signed agreement. Locke CRE extends that design to commercial transactions, including leases, options, and continuing obligations.
@@ -35,7 +37,7 @@ A buyer and seller extend the inspection period. The transaction coordinator nee
 
 The screens use synthetic records to illustrate the proposed review process. The residential and commercial products are in development. The example describes the intended workflow and does not establish production availability.
 
-## Transaction design and validation
+## Reviewing an amendment
 
 ### Residential transactions
 
@@ -50,6 +52,21 @@ A lease can specify different dates for an option, a notice and the end of a ter
 In this example, only the inspection period changes. A reviewer should be able to trace the revised deadline to the amendment and confirm that the original closing date remains intact.
 
 The example defines a test for the proposed workflow. It uses fictional terms and dates.
+
+## Commercial • Locke CRE
+
+In the fictional Harbor Town transaction, a March 20 amendment changes two existing dates and adds a payment. One original deadline remains in force.
+
+| Obligation | Original | Proposed result | Where to check |
+|---|---|---|---|
+| Environmental contingency | March 25 | April 8 | Amendment §1 |
+| Closing | April 30 | May 14 | Amendment §2 |
+| Additional deposit | No additional payment | $50,000 due April 1 | Amendment §3 |
+| Title review | March 27 | March 27 | Amendment §4 |
+
+All dates in this example fall in 2026. The additional deposit is separate from the original deposit. The unchanged title review is the earliest outstanding item in this table after approval.
+
+[Dealpath](https://www.dealpath.com/acquisitions/) covers acquisition pipelines, workflows and critical dates. For a commercial team, the Locke CRE concept focuses on how an amendment changes both the schedule and the money due.
 
 ## Software comparison
 
@@ -77,8 +94,12 @@ _These comparisons describe vendor documentation and illustrate what to evaluate
 - [Product capabilities](https://github.com/Locke-Development/Locke_Real_Estate_Management/blob/main/CAPABILITIES.md)
 - [Development overview](https://github.com/Locke-Development/Locke_Real_Estate_Management/blob/main/BROCHURE.md)
 
-This public repository documents the product and its architecture. Application source code is private.
+This showcase covers the customer workflow. The application is proprietary.
 
-Locke Development builds software for legal research, document preparation and review. Its services exclude legal advice and representation.
+These examples illustrate product workflows. They do not provide legal advice.
 
 [Locke Development](https://lockedevelopment.com/) · [Business inquiries on LinkedIn](https://www.linkedin.com/in/randy-v-27b238178/)
+
+## Help improve Locke Real Estate Management
+
+**Which missed obligation causes the most rework in your transactions?** [Share your suggestion in Discussions](https://github.com/Locke-Development/Locke_Real_Estate_Management/discussions) or [report a problem](https://github.com/Locke-Development/Locke_Real_Estate_Management/issues). Describe the step, what you expected and what happened. Posts are public. Use fictional examples and leave out names, documents, account details and screenshots containing personal information.

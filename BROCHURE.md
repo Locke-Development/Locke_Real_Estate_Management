@@ -13,42 +13,34 @@ except as permitted by applicable law or written agreement.
 ============================================================
 -->
 
-# LOCKE REAL ESTATE MANAGEMENT
-### Turn the contract into coordinated action.
+# Locke Real Estate Management
 
-**Product preview · In development · Locke Development**
+**Locke RE and Locke CRE • In development • Fictional examples**
 
-A real-estate transaction moves on contract language: contingency dates, financing milestones, notices, required documents, and shifting obligations. Locke Real Estate Management is designed to give agents, brokers, and transaction coordinators a connected operating picture — grounded in the documents governing the deal.
+## An amendment moves two dates. Which one stays put?
 
-## The difference is the handoff from analysis to execution
+Changing every date on a transaction checklist could hide a deadline that still matters. Locke RE and Locke CRE are being designed to show the original clause, the proposed change and the decision that puts it on the calendar.
 
-**01 / Understand the agreement.** Ingest purchase agreements, amendments, addenda, disclosures and notices; identify important operational terms and preserve links to their source material.
+[Residential concept](https://lockedevelopment.com/products/re.html) · [Commercial concept](https://lockedevelopment.com/products/cre.html) · [Concept screens](https://github.com/Locke-Development/Locke_Real_Estate_Management/blob/main/SCREENS.md)
 
-**02 / Keep the evidence attached.** Display proposed findings beside the originating clause or page, with confidence and review state rather than an unexplained AI assertion.
+![Contract review concept · Illustrative data](assets/review.svg)
 
-**03 / Put deadlines to work.** Turn approved contractual dates and obligations into accountable assignments, reminders, escalation and calendar coordination.
+## What to look for
 
-**04 / Make amendments operational.** Preview changed terms and how they affect previously approved deadlines, work queues, and notifications; apply consequential changes only after review.
+### Read the original clause
 
-**05 / Give brokers a command view.** Collect time-critical exceptions, missing information, and pending approvals across transactions, personnel and offices.
+Identify the triggering event and the date it controls. In a residential example, separate inspection from closing.
 
-## Designed for real brokerage roles
+### Compare the amendment
 
-| Role | Intended experience |
-|---|---|
-| Agent | Deal status, document review, actionable next steps, client-safe communication drafts. |
-| Transaction coordinator | Document completeness, deadline ownership, closing progression and follow-ups. |
-| Managing broker | Exception queues, non-standard clauses, approval decisions and office-level visibility. |
-| Brokerage administrator | Team structure, access, routing, configuration and operational reporting. |
+For Harbor Town, check both replacement dates and the additional deposit. Identify the obligation the amendment preserves.
 
-## Where the product fits
+### Review the schedule
 
-Locke Real Estate Management is **transaction intelligence and execution infrastructure**, designed to complement a brokerage's existing systems. Its initial direction excludes replacing CRM, lead generation, IDX listings, and native electronic-signing services.
+Verify that March 27 still appears before the April payment. Confirm that a rejection would preserve the original schedule.
 
-## See the proposed interface
+These examples illustrate product workflows. They do not provide legal advice.
 
-![Brokerage Command Center concept](assets/dashboard.svg)
+**Which missed obligation causes the most rework in your transactions?** [Share your suggestion in Discussions](https://github.com/Locke-Development/Locke_Real_Estate_Management/discussions) or [report a problem](https://github.com/Locke-Development/Locke_Real_Estate_Management/issues). Describe the step, what you expected and what happened. Posts are public. Use fictional examples and leave out names, documents, account details and screenshots containing personal information.
 
-[All sample screens](SCREENS.md) · [Detailed product capabilities](CAPABILITIES.md) · [Locke Development](https://lockedevelopment.com/)
-
-*Concept designs use fabricated sample addresses, names and metrics; final implementation may differ.*
+[Product overview](https://github.com/Locke-Development/Locke_Real_Estate_Management) · [Release guide](https://github.com/Locke-Development/Locke_Real_Estate_Management/blob/main/RELEASE.md) · [Locke Development](https://lockedevelopment.com/)

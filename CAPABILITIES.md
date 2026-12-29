@@ -13,29 +13,33 @@ except as permitted by applicable law or written agreement.
 ============================================================
 -->
 
-# Product capabilities and design direction
+# Locke Real Estate Management | Availability and scope
 
+December 29, 2026 · Locke RE and Locke CRE • In development • Fictional examples
 
-| Product area | Planned behavior |
-|---|---|
-| Document intake | Receive purchase agreements, amendments, addenda, disclosures, notices, inspection and financing documents. |
-| Source-grounded intelligence | Extract proposed terms with verifiable source excerpts, document version, page and section provenance. |
-| Amendment management | Compare versions, preview changes to deadlines or obligations, and preserve prior approved records. |
-| Decision control | Require appropriate human review for consequential changes, log approvals and support corrections. |
-| Task management | Assign obligations, stage-aware checklists, reminders, escalations and completion evidence. |
-| Brokerage oversight | Expose urgent exceptions, missing documents, overdue acknowledgments and unassigned work. |
-| Contract questions | Ask questions against permitted transaction documents with precise evidence or explicit abstention. |
+[Residential concept](https://lockedevelopment.com/products/re.html) · [Commercial concept](https://lockedevelopment.com/products/cre.html) · [Concept screens](https://github.com/Locke-Development/Locke_Real_Estate_Management/blob/main/SCREENS.md)
 
-## Illustrative end-to-end transaction journey
+## Residential • Locke RE
 
-1. Create transaction and assign the agent, coordinator and broker.
-2. Ingest the contract and relevant supplementary documents.
-3. Review AI-proposed terms against original quoted evidence.
-4. Approve operative deadlines and obligations.
-5. Coordinate tasks, reminders, and calendar records.
-6. Review subsequent amendments and approve any downstream changes.
-7. Resolve closing-readiness exceptions with recorded responsibility.
+A buyer and seller extend the inspection window. Their amendment says nothing about closing. The proposed review screen pairs each deadline with its source paragraph. The coordinator should be able to accept the inspection extension and see that the closing date has stayed put. A broker reviewing the file should be able to find the amendment that justified the change.
 
-**Explicit exclusions from the initial product scope:** general CRM replacement; consumer IDX listing platform; lead generation; native e-signature execution.
+## Commercial • Locke CRE
 
-[Back to README](README.md) · [Brochure](BROCHURE.md) · [Sample screens](SCREENS.md)
+In the fictional Harbor Town transaction, a March 20 amendment changes two existing dates and adds a payment. One original deadline remains in force.
+
+| Obligation | Original | Proposed result | Where to check |
+|---|---|---|---|
+| Environmental contingency | March 25 | April 8 | Amendment §1 |
+| Closing | April 30 | May 14 | Amendment §2 |
+| Additional deposit | No additional payment | $50,000 due April 1 | Amendment §3 |
+| Title review | March 27 | March 27 | Amendment §4 |
+
+All dates in this example fall in 2026. The additional deposit is separate from the original deposit. The unchanged title review is the earliest outstanding item in this table after approval.
+
+## What the demonstration should prove
+
+Before approval, the original dates should stay in effect. Approval should update the two dates, record the payment once and preserve March 27. Rejecting the proposed change should leave the schedule intact. The reviewer should be able to open the supporting wording for each decision.
+
+The public gallery shows interface concepts with synthetic data. These examples describe a design in development. They are not instructions for a live transaction or a production release.
+
+[Product overview](https://github.com/Locke-Development/Locke_Real_Estate_Management) · [Release guide](https://github.com/Locke-Development/Locke_Real_Estate_Management/blob/main/RELEASE.md) · [Locke Development](https://lockedevelopment.com/)
